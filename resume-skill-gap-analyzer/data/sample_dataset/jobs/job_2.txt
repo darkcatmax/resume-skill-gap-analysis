@@ -1,0 +1,11 @@
+We need a Python Engineer to work on data-driven services.
+
+Responsibilities:
+- Build data pipelines using Python and pandas.
+- Apply NLP techniques for entity extraction.
+- Design REST APIs for consumption by clients.
+- Use AWS for scalable infrastructure.
+- Use GitHub for collaboration and code reviews.
+
+Required Skills:
+Python, pandas, NLP, REST, AWS, GitHub

@@ -1,0 +1,8 @@
+Priya Nair
+Backend Engineer
+
+Skills: Java, SQL, AWS, Docker, Kubernetes, microservices, REST APIs.
+Experience:
+- Built and deployed microservices on AWS using Docker and Kubernetes.
+- Wrote SQL queries for analytics and operational reporting.
+- Developed REST APIs and integrated with internal services.

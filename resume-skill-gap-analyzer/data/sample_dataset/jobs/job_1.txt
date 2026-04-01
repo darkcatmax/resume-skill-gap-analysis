@@ -1,0 +1,10 @@
+We are looking for an NLP Data Scientist to join our team.
+
+Responsibilities:
+- Build NLP systems for text classification and information extraction.
+- Use Python to develop scalable data mining pipelines.
+- Apply scikit-learn and spaCy for feature extraction and modeling.
+- Work with Git for version control and collaboration.
+
+Required Skills:
+Python, NLP, data mining, scikit-learn, spaCy, Git

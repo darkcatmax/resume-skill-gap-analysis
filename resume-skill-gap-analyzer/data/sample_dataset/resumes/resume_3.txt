@@ -1,0 +1,8 @@
+Marcus Lee
+Software Engineer
+
+Skills: C++, Linux, algorithms, Git, data structures.
+Experience:
+- Implemented algorithms in C++ for performance-critical systems.
+- Worked in Linux environments and optimized memory usage.
+- Used Git for code versioning and collaboration.

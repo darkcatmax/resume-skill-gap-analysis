@@ -1,0 +1,7 @@
+Sara Kim
+Frontend Developer
+
+Skills: JavaScript, React, HTML, CSS, REST API integration.
+Experience:
+- Built React components for dashboards.
+- Integrated with backend REST APIs using JavaScript.

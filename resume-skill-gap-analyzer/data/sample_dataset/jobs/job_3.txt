@@ -1,0 +1,10 @@
+Machine Learning Engineer needed for feature engineering and modeling.
+
+Responsibilities:
+- Use Python for data preprocessing and model development.
+- Build TF-IDF features for text analytics.
+- Train ML models using scikit-learn.
+- Evaluate model performance and iterate.
+
+Required Skills:
+Python, machine learning, data preprocessing, TF-IDF, scikit-learn

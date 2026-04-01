@@ -1,0 +1,6 @@
+resume_file,job_file,expected_missing_skills
+resume_1.txt,job_1.txt,"natural language processing;scikit-learn;spacy;data mining;git"
+resume_2.txt,job_2.txt,"python;pandas;natural language processing;github"
+resume_3.txt,job_3.txt,"python;machine learning;data preprocessing;tf-idf;scikit-learn"
+resume_4.txt,job_4.txt,"nodejs;sql;docker;typescript;natural language processing"
+resume_5.txt,job_5.txt,"natural language processing;spacy;transformers;hugging face;evaluation metrics"

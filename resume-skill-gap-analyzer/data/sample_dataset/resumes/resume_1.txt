@@ -1,0 +1,8 @@
+Alex Johnson
+Data Analyst
+
+Skills: Python, pandas, SQL, Excel, machine learning, data visualization.
+Experience:
+- Built analytics pipelines in Python using pandas and SQL.
+- Trained basic machine learning models for classification.
+- Developed dashboards and automated weekly reporting.

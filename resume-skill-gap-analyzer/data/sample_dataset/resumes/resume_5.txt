@@ -1,0 +1,8 @@
+Dr. Elena Ruiz
+Data Scientist
+
+Skills: Python, NumPy, scikit-learn, Docker, AWS, machine learning.
+Experience:
+- Built ML pipelines in Python with scikit-learn.
+- Used Docker for reproducible training environments.
+- Deployed models on AWS.

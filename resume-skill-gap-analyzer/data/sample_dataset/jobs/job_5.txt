@@ -1,0 +1,10 @@
+NLP Data Scientist role for building production search and analytics.
+
+Responsibilities:
+- Use spaCy for tokenization and entity extraction.
+- Use Transformers for advanced NLP modeling.
+- Work with Hugging Face models and fine-tuning workflows.
+- Apply evaluation metrics for model monitoring and iteration.
+
+Required Skills:
+NLP, spaCy, Transformers, Hugging Face, evaluation metrics

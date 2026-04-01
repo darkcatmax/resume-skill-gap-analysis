@@ -1,0 +1,11 @@
+Full-stack role focused on building AI-enabled web services.
+
+Responsibilities:
+- Implement Nodejs services and REST APIs.
+- Connect applications with SQL databases.
+- Package deployments using Docker containers.
+- Work with TypeScript codebases.
+- Apply NLP for search and text analytics.
+
+Required Skills:
+Nodejs, REST, SQL, Docker, TypeScript, NLP
